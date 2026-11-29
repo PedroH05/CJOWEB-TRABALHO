@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HospedaJá - Aluguel de casas, chalés e hotéis</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body>
+
+    <!-- cabeçalho -->
+    <header>
+        <div class="container topo">
+            <a href="index.html" class="logo">Hospeda<span>Já</span></a>
+
+            <!-- menu -->
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="ativo">Início</a></li>
+                    <li><a href="hospedagens.html">Hospedagens</a></li>
+                    <li><a href="detalhes.html">Destaque</a></li>
+                    <li><a href="reserva.html">Reservar</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- banner -->
+    <section class="banner">
+        <p id="saudacao"></p>
+        <h1>Encontre o lugar perfeito para sua próxima viagem</h1>
+        <p>Casas, chalés, pousadas e hotéis na Serra da Mantiqueira e no litoral paulista.</p>
+        <a href="hospedagens.html" class="botao">Ver hospedagens</a>
+    </section>
+
+    <!-- destaques da semana -->
+    <section class="secao">
+        <div class="container">
+            <h2>Destaques da semana</h2>
+            <p class="subtitulo">As hospedagens mais bem avaliadas pelos nossos hóspedes</p>
+
+            <div class="grade">
+                <!-- cards das hospedagens -->
+                <div class="card">
+                    <img src="img/chale.jpg" alt="Chalé Pinheiros">
+                    <div class="card-info">
+                        <span class="etiqueta">Chalé</span>
+                        <span class="nota">★ 4,9</span>
+                        <h3>Chalé Pinheiros</h3>
+                        <p class="cidade">Campos do Jordão - SP</p>
+                        <p class="preco">R$ 450 <small>/ noite</small></p>
+                        <a href="detalhes.html" class="botao botao-secundario">Ver detalhes</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/praia.jpg" alt="Casa Pé na Areia">
+                    <div class="card-info">
+                        <span class="etiqueta">Casa</span>
+                        <span class="nota">★ 4,8</span>
+                        <h3>Casa Pé na Areia</h3>
+                        <p class="cidade">Ubatuba - SP</p>
+                        <p class="preco">R$ 610 <small>/ noite</small></p>
+                        <a href="reserva.html?hospedagem=casa-praia" class="botao botao-secundario">Reservar</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/pousada.jpg" alt="Pousada Pedra do Baú">
+                    <div class="card-info">
+                        <span class="etiqueta">Pousada</span>
+                        <span class="nota">★ 4,7</span>
+                        <h3>Pousada Pedra do Baú</h3>
+                        <p class="cidade">São Bento do Sapucaí - SP</p>
+                        <p class="preco">R$ 290 <small>/ noite</small></p>
+                        <a href="reserva.html?hospedagem=pousada" class="botao botao-secundario">Reservar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- como reservar -->
+    <section class="secao">
+        <div class="container">
+            <h2>Como reservar</h2>
+            <p class="subtitulo">Em poucos passos você garante a sua estadia</p>
+
+            <ol class="lista-passos">
+                <li>Procure uma hospedagem na página <a href="hospedagens.html">Hospedagens</a>, filtrando por tipo, cidade ou preço.</li>
+                <li>Veja as fotos, as comodidades e a tabela de preços da hospedagem escolhida.</li>
+                <li>Preencha o formulário de reserva com seus dados e as datas da viagem.</li>
+                <li>Confira o valor total calculado na hora e aplique um cupom de desconto, se tiver.</li>
+                <li>Confirme a reserva e receba seu código por e-mail. Boa viagem! </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- o que dizem nossos hóspedes -->
+    <section class="secao">
+        <div class="container">
+            <h2>O que dizem nossos hóspedes</h2>
+            <p class="subtitulo">Avaliações reais de quem já viajou com a gente</p>
+
+            <div class="grade">
+                <div class="depoimento">
+                    "O chalé era ainda mais bonito que nas fotos. A lareira foi o ponto alto da viagem!"
+                    <strong>— Mariana, São Paulo</strong>
+                </div>
+                <div class="depoimento">
+                    "Reservei em menos de 5 minutos e o anfitrião foi super atencioso. Recomendo!"
+                    <strong>— Carlos, Taubaté</strong>
+                </div>
+                <div class="depoimento">
+                    "Usei o cupom de primeira reserva e economizei bastante. Já quero voltar."
+                    <strong>— Fernanda, São José dos Campos</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- faixa pra quem quer anunciar -->
+    <section class="faixa">
+        <h2>Tem um imóvel para alugar?</h2>
+        <p>Anuncie gratuitamente na HospedaJá e receba hóspedes do Brasil inteiro.</p>
+        <br>
+        <a href="contato.html" class="botao botao-secundario">Quero anunciar</a>
+    </section>
+
+    <!-- rodapé -->
+    <footer>
+        <p>&copy; 2026 HospedaJá - Trabalho de Desenvolvimento Web 1 - IFSP Campos do Jordão</p>
+        <p><a href="contato.html">Fale conosco</a></p>
+    </footer>
+
+    <!-- botão voltar ao topo -->
+    <button id="btnTopo" onclick="voltarAoTopo()" title="Voltar ao topo">↑</button>
+
+</body>
+</html>

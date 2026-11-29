@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservar - HospedaJá</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body>
+
+    <!-- cabeçalho -->
+    <header>
+        <div class="container topo">
+            <a href="index.html" class="logo">Hospeda<span>Já</span></a>
+            <!-- menu -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="hospedagens.html">Hospedagens</a></li>
+                    <li><a href="detalhes.html">Destaque</a></li>
+                    <li><a href="reserva.html" class="ativo">Reservar</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- faça sua reserva -->
+    <section class="banner-pagina">
+        <h1>Faça sua reserva</h1>
+        <p>O valor é calculado automaticamente enquanto você preenche</p>
+    </section>
+
+    <section class="secao">
+        <div class="container form-reserva">
+
+            <!-- formulário -->
+            <form class="caixa" onsubmit="return validarReserva()">
+                <h3>Dados da reserva</h3>
+
+                <div class="campo">
+                    <label for="hospedagem">Hospedagem *</label>
+                    <select id="hospedagem" onchange="calcularReserva()">
+                        <option value="">-- Escolha uma opção --</option>
+                        <option value="chale">Chalé Pinheiros - Campos do Jordão</option>
+                        <option value="casa-serra">Casa Vista da Serra - Santo Antônio do Pinhal</option>
+                        <option value="hotel">Hotel Montanha Azul - Campos do Jordão</option>
+                        <option value="pousada">Pousada Pedra do Baú - São Bento do Sapucaí</option>
+                        <option value="casa-praia">Casa Pé na Areia - Ubatuba</option>
+                        <option value="apartamento">Apartamento Centro - São Paulo</option>
+                        <option value="cabana">Cabana do Lago - Monteiro Lobato</option>
+                        <option value="fazenda">Hotel Fazenda Mantiqueira - Gonçalves</option>
+                    </select>
+                    <small id="avisoCapacidade"></small>
+                </div>
+
+                <div class="linha">
+                    <div class="campo">
+                        <label for="checkin">Check-in *</label>
+                        <input type="date" id="checkin" onchange="calcularReserva()">
+                    </div>
+                    <div class="campo">
+                        <label for="checkout">Check-out *</label>
+                        <input type="date" id="checkout" onchange="calcularReserva()">
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="hospedes">Número de hóspedes *</label>
+                    <input type="number" id="hospedes" min="1" max="10" value="1">
+                </div>
+
+                <h3>Seus dados</h3>
+
+                <div class="campo">
+                    <label for="nome">Nome completo *</label>
+                    <input type="text" id="nome" placeholder="Ex: Maria da Silva">
+                </div>
+
+                <div class="linha">
+                    <div class="campo">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" placeholder="seuemail@exemplo.com">
+                    </div>
+                    <div class="campo">
+                        <label for="telefone">Telefone *</label>
+                        <input type="tel" id="telefone" placeholder="(12) 99999-9999">
+                    </div>
+                </div>
+
+                <div class="campo opcoes">
+                    <label>Forma de pagamento</label><br>
+                    <input type="radio" name="pagamento" id="pix" checked> <label for="pix">Pix</label>
+                    <input type="radio" name="pagamento" id="cartao"> <label for="cartao">Cartão de crédito</label>
+                    <input type="radio" name="pagamento" id="boleto"> <label for="boleto">Boleto</label>
+                </div>
+
+                <div class="campo">
+                    <label for="observacoes">Observações</label>
+                    <textarea id="observacoes" rows="3" placeholder="Horário de chegada, pedidos especiais..."></textarea>
+                </div>
+
+                <div class="campo opcoes">
+                    <input type="checkbox" id="termos">
+                    <label for="termos">Li e aceito as regras da casa *</label>
+                </div>
+
+                <button type="submit" class="botao">Confirmar reserva</button>
+                <button type="reset" class="botao botao-secundario">Limpar</button>
+
+                <div id="mensagemConfirmacao"></div>
+            </form>
+
+            <aside class="caixa resumo">
+                <h3>Resumo</h3>
+                <p><span>Diária</span> <span id="resumoDiaria">R$ 0,00</span></p>
+                <p><span>Noites</span> <span id="resumoNoites">0</span></p>
+                <p><span>Subtotal</span> <span id="resumoSubtotal">R$ 0,00</span></p>
+                <p><span>Taxa de serviço (10%)</span> <span id="resumoServico">R$ 0,00</span></p>
+                <p><span>Taxa de limpeza</span> <span id="resumoLimpeza">R$ 0,00</span></p>
+                <p><span>Desconto</span> <span id="resumoDesconto">- R$ 0,00</span></p>
+                <p class="total"><span>Total</span> <span id="resumoTotal">R$ 0,00</span></p>
+
+                <small id="cupomAplicado"></small><br><br>
+                <button type="button" class="botao botao-secundario" onclick="aplicarCupom()">Tenho um cupom</button>
+                <p><small>Dica: experimente o cupom JORDAO10</small></p>
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- rodapé -->
+    <footer>
+        <p>&copy; 2026 HospedaJá - Trabalho de Desenvolvimento Web 1 - IFSP Campos do Jordão</p>
+        <p><a href="contato.html">Fale conosco</a></p>
+    </footer>
+
+    <!-- botão voltar ao topo -->
+    <button id="btnTopo" onclick="voltarAoTopo()" title="Voltar ao topo">↑</button>
+
+</body>
+</html>

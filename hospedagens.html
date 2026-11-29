@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospedagens - HospedaJá</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body>
+
+    <!-- cabeçalho -->
+    <header>
+        <div class="container topo">
+            <a href="index.html" class="logo">Hospeda<span>Já</span></a>
+            <!-- menu -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="hospedagens.html" class="ativo">Hospedagens</a></li>
+                    <li><a href="detalhes.html">Destaque</a></li>
+                    <li><a href="reserva.html">Reservar</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- todas as hospedagens -->
+    <section class="banner-pagina">
+        <h1>Todas as hospedagens</h1>
+    </section>
+
+    <section class="secao">
+        <div class="container">
+
+            <!-- filtros -->
+            <div class="filtros">
+                <input type="text" id="buscaCidade" placeholder="Buscar por cidade..." onkeyup="aplicarFiltros()">
+
+                <select id="precoMaximo" onchange="aplicarFiltros()">
+                    <option value="0">Qualquer preço</option>
+                    <option value="300">Até R$ 300</option>
+                    <option value="450">Até R$ 450</option>
+                    <option value="600">Até R$ 600</option>
+                </select>
+
+                <div>
+                    <button class="btn-filtro ativo" onclick="filtrarTipo('todos', this)">Todos</button>
+                    <button class="btn-filtro" onclick="filtrarTipo('casa', this)">Casas</button>
+                    <button class="btn-filtro" onclick="filtrarTipo('chale', this)">Chalés</button>
+                    <button class="btn-filtro" onclick="filtrarTipo('hotel', this)">Hotéis</button>
+                    <button class="btn-filtro" onclick="filtrarTipo('pousada', this)">Pousadas</button>
+                    <button class="btn-filtro" onclick="filtrarTipo('apartamento', this)">Apartamentos</button>
+                </div>
+            </div>
+
+            <p id="contadorResultados">8 hospedagem(ns) encontrada(s)</p>
+
+            <div class="grade">
+
+                <!-- cards das hospedagens -->
+                <div class="card" data-tipo="chale" data-cidade="Campos do Jordão" data-preco="450">
+                    <img src="img/chale.jpg" alt="Chalé Pinheiros">
+                    <div class="card-info">
+                        <span class="etiqueta">Chalé</span> <span class="nota">★ 4,9</span>
+                        <h3>Chalé Pinheiros</h3>
+                        <p class="cidade">Campos do Jordão - SP · 4 hóspedes</p>
+                        <p class="preco">R$ 450 <small>/ noite</small></p>
+                        <a href="detalhes.html" class="botao botao-secundario">Ver detalhes</a>
+                    </div>
+                </div>
+
+                <div class="card" data-tipo="casa" data-cidade="Santo Antônio do Pinhal" data-preco="380">
+                    <img src="img/casa.jpg" alt="Casa Vista da Serra">
+                    <div class="card-info">
+                        <span class="etiqueta">Casa</span> <span class="nota">★ 4,6</span>
+                        <h3>Casa Vista da Serra</h3>
+                        <p class="cidade">Santo Antônio do Pinhal - SP · 6 hóspedes</p>
+                        <p class="preco">R$ 380 <small>/ noite</small></p>
+                        <a href="reserva.html?hospedagem=casa-serra" class="botao botao-secundario">Reservar</a>
+                    </div>
+                </div>
+
+                <div class="card" data-tipo="hotel" data-cidade="Campos do Jordão" data-preco="520">
+                    <img src="img/hotel.jpg" alt="Hotel Montanha Azul">
+                    <div class="card-info">
+                        <span class="etiqueta">Hotel</span> <span class="nota">★ 4,5</span>
+                        <h3>Hotel Montanha Azul</h3>
+                        <p class="cidade">Campos do Jordão - SP · 2 hóspedes</p>
+                        <p class="preco">R$ 520 <small>/ noite</small></p>
+                        <a href="reserva.html?hospedagem=hotel" class="botao botao-secundario">Reservar</a>
+                    </div>
+                </div>
+
+                <div class="card" data-tipo="pousada" data-cidade="São Bento do Sapucaí" data-preco="290">
+                    <img src="img/pousada.jpg" alt="Pousada Pedra do Baú">
+                    <div class="card-info">
+                        <span class="etiqueta">Pousada</span> <span class="nota">★ 4,7</span>
+                        <h3>Pousada Pedra do Baú</h3>
+                        <p class="cidade">São Bento do Sapucaí - SP · 3 hóspedes</p>
+                        <p class="preco">R$ 290 <small>/ noite</small></p>
+                        <a href="reserva.html?hospedagem=pousada" class="botao botao-secundario">Reservar</a>
+                    </div>
+                </div>
+
+                <div class="card" data-tipo="casa" data-cidade="Ubatuba" data-preco="610">
+                    <img src="img/praia.jpg" alt="Casa Pé na Areia">
+                    <div class="card-info">
+                        <span class="etiqueta">Casa</span> <span class="nota">★ 4,8</span>
+                        <h3>Casa Pé na Areia</h3>
+                        <p class="cidade">Ubatuba - SP · 8 hóspedes</p>
+                        <p class="preco">R$ 610 <small>/ noite</small></p>
+                        <a href="reserva.html?hospedagem=casa-praia" class="botao botao-secundario">Reservar</a>
+                    </div>
+                </div>
+
+                <div class="card" data-tipo="apartamento" data-cidade="São Paulo" data-preco="230">
+                    <img src="img/apartamento.jpg" alt="Apartamento Centro">
+                    <div class="card-info">
+                        <span class="etiqueta">Apartamento</span> <span class="nota">★ 4,3</span>
+                        <h3>Apartamento Centro</h3>
+                        <p class="cidade">São Paulo - SP · 2 hóspedes</p>
+                        <p class="preco">R$ 230 <small>/ noite</small></p>
+                        <a href="reserva.html?hospedagem=apartamento" class="botao botao-secundario">Reservar</a>
+                    </div>
+                </div>
+
+                <div class="card" data-tipo="chale" data-cidade="Monteiro Lobato" data-preco="340">
+                    <img src="img/cabana.jpg" alt="Cabana do Lago">
+                    <div class="card-info">
+                        <span class="etiqueta">Chalé</span> <span class="nota">★ 4,8</span>
+                        <h3>Cabana do Lago</h3>
+                        <p class="cidade">Monteiro Lobato - SP · 2 hóspedes</p>
+                        <p class="preco">R$ 340 <small>/ noite</small></p>
+                        <a href="reserva.html?hospedagem=cabana" class="botao botao-secundario">Reservar</a>
+                    </div>
+                </div>
+
+                <div class="card" data-tipo="hotel" data-cidade="Gonçalves" data-preco="480">
+                    <img src="img/fazenda.jpg" alt="Hotel Fazenda Mantiqueira">
+                    <div class="card-info">
+                        <span class="etiqueta">Hotel</span> <span class="nota">★ 4,6</span>
+                        <h3>Hotel Fazenda Mantiqueira</h3>
+                        <p class="cidade">Gonçalves - MG · 4 hóspedes</p>
+                        <p class="preco">R$ 480 <small>/ noite</small></p>
+                        <a href="reserva.html?hospedagem=fazenda" class="botao botao-secundario">Reservar</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <p id="semResultados">Nenhuma hospedagem encontrada. Tente outro filtro.</p>
+        </div>
+    </section>
+
+    <!-- rodapé -->
+    <footer>
+        <p>&copy; 2026 HospedaJá - Trabalho de Desenvolvimento Web 1 - IFSP Campos do Jordão</p>
+        <p><a href="contato.html">Fale conosco</a></p>
+    </footer>
+
+    <!-- botão voltar ao topo -->
+    <button id="btnTopo" onclick="voltarAoTopo()" title="Voltar ao topo">↑</button>
+
+</body>
+</html>

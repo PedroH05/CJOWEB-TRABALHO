@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chalé Pinheiros - HospedaJá</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body>
+
+    <!-- cabeçalho -->
+    <header>
+        <div class="container topo">
+            <a href="index.html" class="logo">Hospeda<span>Já</span></a>
+            <!-- menu -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="hospedagens.html">Hospedagens</a></li>
+                    <li><a href="detalhes.html" class="ativo">Destaque</a></li>
+                    <li><a href="reserva.html">Reservar</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- chalé pinheiros -->
+    <section class="banner-pagina">
+        <h1>Chalé Pinheiros</h1>
+        <p>Campos do Jordão - SP · ★ 4,9 (128 avaliações)</p>
+    </section>
+
+    <section class="secao">
+        <div class="container detalhes">
+
+            <div>
+                <div class="galeria-principal">
+                    <img id="fotoPrincipal" src="img/chale.jpg" alt="Fachada do chalé">
+                </div>
+                <p id="legendaFoto">Fachada do chalé</p>
+
+                <!-- fotos pequenas -->
+                <div class="miniaturas">
+                    <img class="mini selecionada" src="img/chale.jpg" alt="Fachada do chalé"
+                         onmouseover="trocarFoto(this)" onclick="trocarFoto(this)">
+                    <img class="mini" src="img/chale-sala.jpg" alt="Sala com lareira"
+                         onmouseover="trocarFoto(this)" onclick="trocarFoto(this)">
+                    <img class="mini" src="img/chale-quarto.jpg" alt="Quarto de casal"
+                         onmouseover="trocarFoto(this)" onclick="trocarFoto(this)">
+                    <img class="mini" src="img/chale-vista.jpg" alt="Pôr do sol visto da varanda"
+                         onmouseover="trocarFoto(this)" onclick="trocarFoto(this)">
+                </div>
+
+                <br>
+
+                <div class="caixa">
+                    <h3>Sobre o chalé</h3>
+                    <p>
+                        Chalé aconchegante no meio das araucárias, a apenas <strong>10 minutos do Capivari</strong>.
+                        Tem lareira, varanda com vista para a serra e cozinha completa. Ideal para casais
+                        e pequenas famílias que querem <em>descansar e aproveitar o friozinho</em> da Mantiqueira.
+                    </p>
+                </div>
+
+                <div class="caixa">
+                    <h3>O que este lugar oferece</h3>
+                    <ul class="lista-comodidades">
+                        <li>Lareira a lenha</li>
+                        <li>Wi-Fi rápido</li>
+                        <li>Cozinha completa</li>
+                        <li>Estacionamento grátis</li>
+                        <li>Banheira de hidromassagem</li>
+                        <li>Smart TV</li>
+                        <li>Aceita pets</li>
+                        <li>Trilha particular</li>
+                    </ul>
+                </div>
+
+                <div class="caixa">
+                    <h3>Regras da casa</h3>
+                    <ol>
+                        <li>Check-in a partir das 14h.</li>
+                        <li>Check-out até as 11h.</li>
+                        <li>Proibido fumar dentro do chalé.</li>
+                        <li>Silêncio entre 22h e 8h.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div>
+                <div class="caixa" style="position: relative;">
+                    <p class="preco">R$ 450 <small>/ noite (baixa temporada)</small></p>
+                    <p>Capacidade: 4 hóspedes · 2 quartos · 1 banheiro</p>
+                    <br>
+                    <a href="reserva.html?hospedagem=chale" class="botao">Reservar agora</a>
+                </div>
+
+                <div class="caixa">
+                    <h3>Tabela de preços</h3>
+                    <!-- tabela -->
+                    <table>
+                        <caption>Valores da diária por temporada</caption>
+                        <thead>
+                            <tr>
+                                <th>Temporada</th>
+                                <th>Período</th>
+                                <th>Diária</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Baixa</td>
+                                <td>Mar a Mai / Set a Nov</td>
+                                <td>R$ 450</td>
+                            </tr>
+                            <tr>
+                                <td>Média</td>
+                                <td>Dez a Fev</td>
+                                <td>R$ 550</td>
+                            </tr>
+                            <tr>
+                                <td>Alta (inverno)</td>
+                                <td>Jun a Ago</td>
+                                <td>R$ 790</td>
+                            </tr>
+                            <tr>
+                                <td>Feriados</td>
+                                <td>Datas comemorativas</td>
+                                <td>R$ 850</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="3">* Taxa de limpeza de R$ 80 por estadia.</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <div class="caixa">
+                    <h3>Anfitrião</h3>
+                    <p><strong>Roberto Almeida</strong><br>Anfitrião desde 2019 · Responde em até 1 hora</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- rodapé -->
+    <footer>
+        <p>&copy; 2026 HospedaJá - Trabalho de Desenvolvimento Web 1 - IFSP Campos do Jordão</p>
+        <p><a href="contato.html">Fale conosco</a></p>
+    </footer>
+
+    <!-- botão voltar ao topo -->
+    <button id="btnTopo" onclick="voltarAoTopo()" title="Voltar ao topo">↑</button>
+
+</body>
+</html>

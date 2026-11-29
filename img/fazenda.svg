@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+<defs><linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bde3f7"/><stop offset="1" stop-color="#f2fbff"/></linearGradient></defs>
+<rect width="400" height="260" fill="url(#ceu)"/>
+<path d="M0,170 Q100,110 200,160 T400,140 L400,260 L0,260 Z" fill="#7fb56b"/><path d="M0,200 Q120,170 250,200 T400,190 L400,260 L0,260 Z" fill="#5c9e5a"/><rect x="150" y="120" width="110" height="80" fill="#b33a3a"/><polygon points="140,125 205,80 270,125" fill="#7c2323"/><rect x="185" y="150" width="40" height="50" fill="#fff"/><line x1="185" y1="150" x2="225" y2="200" stroke="#b33a3a" stroke-width="4"/><line x1="225" y1="150" x2="185" y2="200" stroke="#b33a3a" stroke-width="4"/><circle cx="60" cy="60" r="22" fill="#ffe27a"/>
+</svg>

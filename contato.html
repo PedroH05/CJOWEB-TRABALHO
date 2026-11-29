@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - HospedaJá</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body>
+
+    <!-- cabeçalho -->
+    <header>
+        <div class="container topo">
+            <a href="index.html" class="logo">Hospeda<span>Já</span></a>
+            <!-- menu -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="hospedagens.html">Hospedagens</a></li>
+                    <li><a href="detalhes.html">Destaque</a></li>
+                    <li><a href="reserva.html">Reservar</a></li>
+                    <li><a href="contato.html" class="ativo">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- fale conosco -->
+    <section class="banner-pagina">
+        <h1>Fale conosco</h1>
+        <p>Dúvidas, sugestões ou quer anunciar seu imóvel? Mande uma mensagem!</p>
+    </section>
+
+    <section class="secao">
+        <div class="container form-reserva">
+
+            <!-- formulário -->
+            <form id="formContato" class="caixa" onsubmit="return validarContato()">
+                <h3>Envie sua mensagem</h3>
+
+                <div class="campo">
+                    <label for="nome">Nome *</label>
+                    <input type="text" id="nome" placeholder="Seu nome">
+                </div>
+
+                <div class="linha">
+                    <div class="campo">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" placeholder="seuemail@exemplo.com">
+                    </div>
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" placeholder="(12) 99999-9999">
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="assunto">Assunto *</label>
+                    <select id="assunto">
+                        <option value="">-- Selecione --</option>
+                        <option value="duvida">Dúvida sobre reserva</option>
+                        <option value="anunciar">Quero anunciar meu imóvel</option>
+                        <option value="cancelamento">Cancelamento</option>
+                        <option value="sugestao">Sugestão ou elogio</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem *</label>
+                    <textarea id="mensagem" rows="5" maxlength="300" placeholder="Escreva aqui..." onkeyup="contarCaracteres()"></textarea>
+                    <p id="contadorCaracteres">300 caracteres restantes</p>
+                </div>
+
+                <button type="submit" class="botao">Enviar mensagem</button>
+            </form>
+
+            <aside>
+                <div class="caixa">
+                    <h3>Atendimento</h3>
+                    <ul>
+                        <li>(12) 3662-0000</li>
+                        <li>WhatsApp: (12) 99999-0000</li>
+                        <li>contato@hospedaja.com.br</li>
+                        <li>Campos do Jordão - SP</li>
+                    </ul>
+                </div>
+
+                <div class="caixa">
+                    <h3>Horário de atendimento</h3>
+                    <!-- tabela -->
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Dia</th>
+                                <th>Horário</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Segunda a sexta</td><td>8h às 20h</td></tr>
+                            <tr><td>Sábado</td><td>9h às 18h</td></tr>
+                            <tr><td>Domingo e feriados</td><td>10h às 16h</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="caixa">
+                    <h3>Quer anunciar?</h3>
+                    <ol>
+                        <li>Envie uma mensagem com o assunto "Quero anunciar".</li>
+                        <li>Nossa equipe faz uma visita ao imóvel.</li>
+                        <li>Tiramos as fotos e publicamos o anúncio.</li>
+                    </ol>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- rodapé -->
+    <footer>
+        <p>&copy; 2026 HospedaJá - Trabalho de Desenvolvimento Web 1 - IFSP Campos do Jordão</p>
+        <p><a href="index.html">Voltar ao início</a></p>
+    </footer>
+
+    <!-- botão voltar ao topo -->
+    <button id="btnTopo" onclick="voltarAoTopo()" title="Voltar ao topo">↑</button>
+
+</body>
+</html>
