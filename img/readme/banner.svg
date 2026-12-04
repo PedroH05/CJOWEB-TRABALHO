@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="HospedaJá">
+  <defs>
+    <pattern id="grade" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#f4f4f5" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="16" fill="#ffffff" stroke="#e4e4e7" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="15" fill="url(#grade)"/>
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="452" y="52" width="296" height="32" rx="16" fill="#ffffff" stroke="#e4e4e7"/>
+    <circle cx="474" cy="68" r="4" fill="#1976d2"/>
+    <text x="606" y="73" text-anchor="middle" font-size="14" font-weight="500" fill="#52525b">Desenvolvimento Web 1 · IFSP</text>
+    <text x="600" y="160" text-anchor="middle" font-size="64" font-weight="700" letter-spacing="-2" fill="#09090b">HospedaJá</text>
+    <text x="600" y="204" text-anchor="middle" font-size="20" fill="#71717a">Casas, chalés, pousadas e hotéis na Serra da Mantiqueira e no litoral paulista.</text>
+    <rect x="460" y="236" width="140" height="40" rx="8" fill="#18181b"/>
+    <text x="530" y="261" text-anchor="middle" font-size="15" font-weight="600" fill="#fafafa">HTML · CSS · JS</text>
+    <rect x="612" y="236" width="128" height="40" rx="8" fill="#ffffff" stroke="#e4e4e7"/>
+    <text x="676" y="261" text-anchor="middle" font-size="15" font-weight="600" fill="#09090b">5 páginas</text>
+  </g>
+</svg>
