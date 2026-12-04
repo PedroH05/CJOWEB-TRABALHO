@@ -9,11 +9,9 @@
 </head>
 <body>
 
-    <!-- cabeçalho -->
     <header>
         <div class="container topo">
             <a href="index.html" class="logo">Hospeda<span>Já</span></a>
-            <!-- menu -->
             <nav>
                 <ul>
                     <li><a href="index.html">Início</a></li>
@@ -26,7 +24,6 @@
         </div>
     </header>
 
-    <!-- todas as hospedagens -->
     <section class="banner-pagina">
         <h1>Todas as hospedagens</h1>
     </section>
@@ -34,7 +31,6 @@
     <section class="secao">
         <div class="container">
 
-            <!-- filtros -->
             <div class="filtros">
                 <input type="text" id="buscaCidade" placeholder="Buscar por cidade..." onkeyup="aplicarFiltros()">
 
@@ -59,7 +55,6 @@
 
             <div class="grade">
 
-                <!-- cards das hospedagens -->
                 <div class="card" data-tipo="chale" data-cidade="Campos do Jordão" data-preco="450">
                     <img src="img/chale.jpg" alt="Chalé Pinheiros">
                     <div class="card-info">
@@ -67,7 +62,7 @@
                         <h3>Chalé Pinheiros</h3>
                         <p class="cidade">Campos do Jordão - SP · 4 hóspedes</p>
                         <p class="preco">R$ 450 <small>/ noite</small></p>
-                        <a href="detalhes.html" class="botao botao-secundario">Ver detalhes</a>
+                        <a href="reserva.html?hospedagem=chale" class="botao botao-secundario">Reservar</a>
                     </div>
                 </div>
 
@@ -154,13 +149,11 @@
         </div>
     </section>
 
-    <!-- rodapé -->
     <footer>
         <p>&copy; 2026 HospedaJá - Trabalho de Desenvolvimento Web 1 - IFSP Campos do Jordão</p>
         <p><a href="contato.html">Fale conosco</a></p>
     </footer>
 
-    <!-- botão voltar ao topo -->
     <button id="btnTopo" onclick="voltarAoTopo()" title="Voltar ao topo">↑</button>
 
 </body>

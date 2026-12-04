@@ -1,18 +1,22 @@
-// variaveis
+// variaveis usadas em mais de uma funcao
+// tipoSelecionado guarda o tipo escolhido no filtro (comeca com "todos")
+// descontoCupom guarda a porcentagem do cupom (0 = sem cupom)
 var tipoSelecionado = "todos";
 var descontoCupom = 0;
 
-// taxas da reserva
+// valores fixos da reserva: taxa de limpeza em reais e taxa de servico de 10%
 var TAXA_LIMPEZA = 80;
 var TAXA_SERVICO = 0.10;
 
-// quando a pagina carrega
+// quando a pagina termina de carregar, mostra a saudacao
+// e ja seleciona a hospedagem se ela veio no link
 window.onload = function () {
     mostrarSaudacao();
     selecionarHospedagemPelaUrl();
 };
 
-// mostra bom dia, boa tarde ou boa noite
+// FUNCIONALIDADE: saudacao (pagina inicial)
+// pega a hora do computador e escreve bom dia, boa tarde ou boa noite
 function mostrarSaudacao() {
     var elemento = document.getElementById("saudacao");
 
@@ -35,7 +39,8 @@ function mostrarSaudacao() {
     elemento.innerHTML = mensagem;
 }
 
-// filtra pelo tipo (casa, chale, hotel...)
+// FUNCIONALIDADE: filtro por tipo (pagina hospedagens)
+// guarda o tipo que foi clicado, deixa o botao marcado e chama o filtro
 function filtrarTipo(tipo, botao) {
     tipoSelecionado = tipo;
 
@@ -49,7 +54,9 @@ function filtrarTipo(tipo, botao) {
     aplicarFiltros();
 }
 
-// filtra por cidade e preco
+// FUNCIONALIDADE: busca por cidade e preco (pagina hospedagens)
+// passa por todos os cards e esconde os que nao batem com o tipo, a cidade e o preco
+// tambem atualiza a quantidade de hospedagens encontradas
 function aplicarFiltros() {
     var textoBusca = document.getElementById("buscaCidade").value.toLowerCase();
     var precoMaximo = Number(document.getElementById("precoMaximo").value);
@@ -83,7 +90,8 @@ function aplicarFiltros() {
     }
 }
 
-// troca a foto grande da galeria
+// FUNCIONALIDADE: galeria de fotos (pagina destaque)
+// coloca a foto pequena que foi clicada no lugar da foto grande e troca a legenda
 function trocarFoto(miniatura) {
     var fotoPrincipal = document.getElementById("fotoPrincipal");
     var legenda = document.getElementById("legendaFoto");
@@ -98,7 +106,7 @@ function trocarFoto(miniatura) {
     miniatura.className = "mini selecionada";
 }
 
-// pega o preco da diaria de cada hospedagem
+// devolve o preco da diaria de cada hospedagem (usada no calculo da reserva)
 function buscarPrecoDiaria(hospedagem) {
     var preco;
 
@@ -117,7 +125,7 @@ function buscarPrecoDiaria(hospedagem) {
     return preco;
 }
 
-// pega quantas pessoas cabem
+// devolve quantas pessoas cabem em cada hospedagem
 function buscarCapacidade(hospedagem) {
     var capacidade;
 
@@ -136,7 +144,7 @@ function buscarCapacidade(hospedagem) {
     return capacidade;
 }
 
-// calcula quantas noites entre as datas
+// calcula quantas noites tem entre a data de entrada e a de saida
 function calcularNoites() {
     var checkin = document.getElementById("checkin").value;
     var checkout = document.getElementById("checkout").value;
@@ -154,12 +162,14 @@ function calcularNoites() {
     return noites;
 }
 
-// deixa o numero no formato R$
+// transforma o numero em texto no formato R$ 0,00
 function formatarDinheiro(valor) {
     return "R$ " + valor.toFixed(2).replace(".", ",");
 }
 
-// calcula o valor total da reserva
+// FUNCIONALIDADE: calculo do valor da reserva (pagina reservar)
+// faz diaria x noites, soma a taxa de servico e a limpeza, tira o desconto
+// e mostra tudo no resumo do lado do formulario
 function calcularReserva() {
     var hospedagem = document.getElementById("hospedagem").value;
     var precoDiaria = buscarPrecoDiaria(hospedagem);
@@ -199,7 +209,7 @@ function calcularReserva() {
     return total;
 }
 
-// ja deixa selecionada a hospedagem que veio no link
+// le o link (ex: reserva.html?hospedagem=chale) e ja deixa a hospedagem escolhida no select
 function selecionarHospedagemPelaUrl() {
     var campo = document.getElementById("hospedagem");
 
@@ -216,7 +226,8 @@ function selecionarHospedagemPelaUrl() {
     calcularReserva();
 }
 
-// pede o cupom de desconto
+// FUNCIONALIDADE: cupom de desconto (pagina reservar)
+// pede o codigo com prompt, ve se o cupom existe e recalcula o valor
 function aplicarCupom() {
     var cupom = prompt("Digite o código do seu cupom de desconto:", "");
 
@@ -251,7 +262,7 @@ function aplicarCupom() {
     calcularReserva();
 }
 
-// deixa o campo vermelho se tiver erro
+// deixa o campo vermelho quando tem erro e tira o vermelho quando esta certo
 function marcarErro(idCampo, temErro) {
     var campo = document.getElementById(idCampo);
 
@@ -262,7 +273,9 @@ function marcarErro(idCampo, temErro) {
     }
 }
 
-// confere o formulario de reserva
+// FUNCIONALIDADE: validacao do formulario de reserva (pagina reservar)
+// confere todos os campos, se tiver algo errado avisa e nao envia
+// se estiver tudo certo pede confirmacao e mostra a mensagem de reserva confirmada
 function validarReserva() {
     var nome = document.getElementById("nome").value;
     var email = document.getElementById("email").value;
@@ -347,7 +360,8 @@ function validarReserva() {
     return false;
 }
 
-// conta as letras da mensagem
+// FUNCIONALIDADE: contador de caracteres (pagina contato)
+// mostra quantas letras ainda podem ser digitadas na mensagem (limite de 300)
 function contarCaracteres() {
     var limite = 300;
     var texto = document.getElementById("mensagem").value;
@@ -363,7 +377,8 @@ function contarCaracteres() {
     }
 }
 
-// confere o formulario de contato
+// FUNCIONALIDADE: validacao do formulario de contato (pagina contato)
+// confere se os campos obrigatorios foram preenchidos e se o e-mail tem @
 function validarContato() {
     var nome = document.getElementById("nome").value;
     var email = document.getElementById("email").value;
@@ -391,6 +406,8 @@ function validarContato() {
     return false;
 }
 
+// FUNCIONALIDADE: botao voltar ao topo (todas as paginas)
+// quando a pagina desce mais de 300px o botao aparece, se voltar pra cima ele some
 window.onscroll = function () {
     var botao = document.getElementById("btnTopo");
 
@@ -401,7 +418,7 @@ window.onscroll = function () {
     }
 };
 
-// volta pro topo da pagina
+// quando clica no botao, sobe a pagina ate o topo
 function voltarAoTopo() {
     window.scrollTo({ top: 0, behavior: "smooth" });
 }
