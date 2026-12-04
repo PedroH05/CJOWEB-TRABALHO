@@ -31,10 +31,8 @@
     <section class="secao">
         <div class="container">
 
-            <!-- filtros: chamam o javascript quando digita ou clica -->
+            <!-- filtros: chamam o javascript quando muda o preco ou clica no tipo -->
             <div class="filtros">
-                <input type="text" id="buscaCidade" placeholder="Buscar por cidade..." onkeyup="aplicarFiltros()">
-
                 <select id="precoMaximo" onchange="aplicarFiltros()">
                     <option value="0">Qualquer preço</option>
                     <option value="300">Até R$ 300</option>
@@ -56,8 +54,8 @@
 
             <div class="grade">
 
-                <!-- data-tipo, data-cidade e data-preco sao lidos pelo javascript no filtro -->
-                <div class="card" data-tipo="chale" data-cidade="Campos do Jordão" data-preco="450">
+                <!-- data-tipo e data-preco sao lidos pelo javascript no filtro -->
+                <div class="card" data-tipo="chale" data-preco="450">
                     <img src="img/chale.jpg" alt="Chalé Pinheiros">
                     <div class="card-info">
                         <span class="etiqueta">Chalé</span> <span class="nota">★ 4,9</span>
@@ -68,7 +66,7 @@
                     </div>
                 </div>
 
-                <div class="card" data-tipo="casa" data-cidade="Santo Antônio do Pinhal" data-preco="380">
+                <div class="card" data-tipo="casa" data-preco="380">
                     <img src="img/casa.jpg" alt="Casa Vista da Serra">
                     <div class="card-info">
                         <span class="etiqueta">Casa</span> <span class="nota">★ 4,6</span>
@@ -79,7 +77,7 @@
                     </div>
                 </div>
 
-                <div class="card" data-tipo="hotel" data-cidade="Campos do Jordão" data-preco="520">
+                <div class="card" data-tipo="hotel" data-preco="520">
                     <img src="img/hotel.jpg" alt="Hotel Montanha Azul">
                     <div class="card-info">
                         <span class="etiqueta">Hotel</span> <span class="nota">★ 4,5</span>
@@ -90,7 +88,7 @@
                     </div>
                 </div>
 
-                <div class="card" data-tipo="pousada" data-cidade="São Bento do Sapucaí" data-preco="290">
+                <div class="card" data-tipo="pousada" data-preco="290">
                     <img src="img/pousada.jpg" alt="Pousada Pedra do Baú">
                     <div class="card-info">
                         <span class="etiqueta">Pousada</span> <span class="nota">★ 4,7</span>
@@ -101,7 +99,7 @@
                     </div>
                 </div>
 
-                <div class="card" data-tipo="casa" data-cidade="Ubatuba" data-preco="610">
+                <div class="card" data-tipo="casa" data-preco="610">
                     <img src="img/praia.jpg" alt="Casa Pé na Areia">
                     <div class="card-info">
                         <span class="etiqueta">Casa</span> <span class="nota">★ 4,8</span>
@@ -112,7 +110,7 @@
                     </div>
                 </div>
 
-                <div class="card" data-tipo="apartamento" data-cidade="São Paulo" data-preco="230">
+                <div class="card" data-tipo="apartamento" data-preco="230">
                     <img src="img/apartamento.jpg" alt="Apartamento Centro">
                     <div class="card-info">
                         <span class="etiqueta">Apartamento</span> <span class="nota">★ 4,3</span>
@@ -123,7 +121,7 @@
                     </div>
                 </div>
 
-                <div class="card" data-tipo="chale" data-cidade="Monteiro Lobato" data-preco="340">
+                <div class="card" data-tipo="chale" data-preco="340">
                     <img src="img/cabana.jpg" alt="Cabana do Lago">
                     <div class="card-info">
                         <span class="etiqueta">Chalé</span> <span class="nota">★ 4,8</span>
@@ -134,7 +132,7 @@
                     </div>
                 </div>
 
-                <div class="card" data-tipo="hotel" data-cidade="Gonçalves" data-preco="480">
+                <div class="card" data-tipo="hotel" data-preco="480">
                     <img src="img/fazenda.jpg" alt="Hotel Fazenda Mantiqueira">
                     <div class="card-info">
                         <span class="etiqueta">Hotel</span> <span class="nota">★ 4,6</span>

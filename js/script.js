@@ -54,25 +54,22 @@ function filtrarTipo(tipo, botao) {
     aplicarFiltros();
 }
 
-// FUNCIONALIDADE: busca por cidade e preco (pagina hospedagens)
-// passa por todos os cards e esconde os que nao batem com o tipo, a cidade e o preco
+// FUNCIONALIDADE: filtro por preco (pagina hospedagens)
+// passa por todos os cards e esconde os que nao batem com o tipo e o preco maximo
 // tambem atualiza a quantidade de hospedagens encontradas
 function aplicarFiltros() {
-    var textoBusca = document.getElementById("buscaCidade").value.toLowerCase();
     var precoMaximo = Number(document.getElementById("precoMaximo").value);
     var cards = document.getElementsByClassName("card");
     var visiveis = 0;
 
     for (var i = 0; i < cards.length; i++) {
         var tipoCard = cards[i].getAttribute("data-tipo");
-        var cidadeCard = cards[i].getAttribute("data-cidade").toLowerCase();
         var precoCard = Number(cards[i].getAttribute("data-preco"));
 
         var tipoOk = (tipoSelecionado == "todos" || tipoSelecionado == tipoCard);
-        var cidadeOk = (cidadeCard.indexOf(textoBusca) != -1);
         var precoOk = (precoMaximo == 0 || precoCard <= precoMaximo);
 
-        if (tipoOk && cidadeOk && precoOk) {
+        if (tipoOk && precoOk) {
             cards[i].style.display = "block";
             visiveis++;
         } else {
