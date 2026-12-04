@@ -304,7 +304,8 @@ input[type="date"],
 input[type="number"],
 select,
 textarea {
-    width: 95%;
+    width: 100%;
+    box-sizing: border-box;
     padding: 5px;
     font-size: 14px;
 }
@@ -461,6 +462,45 @@ tbody tr:nth-child(even) td {
 @media (max-width: 768px) {
     .detalhes,
     .form-reserva {
-        grid-template-columns: 1fr;
+        grid-template-columns: 100%;
+    }
+
+    /* menu centralizado e com os links um do lado do outro */
+    header {
+        text-align: center;
+    }
+
+    nav li {
+        display: inline-block;
+        margin: 4px 2px;
+    }
+
+    /* titulos menores pra caber na tela */
+    .banner {
+        padding: 25px 10px;
+    }
+
+    .banner h1,
+    .banner-pagina h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    /* o preco da tabela nao quebra de linha */
+    td:last-child {
+        white-space: nowrap;
+    }
+
+    /* botoes do formulario ocupam a largura toda */
+    form .botao {
+        width: 100%;
+        margin-bottom: 8px;
     }
 }
