@@ -153,6 +153,7 @@ Depois é só abrir o `index.html` no navegador, ou usar a extensão Live Server
 | Kauã Victor Valério Leal | |
 | Enzo Vargas Manfredini | |
 | Luis Eduardo Sales de Oliveira | [@Oliveiraluisdev](https://github.com/Oliveiraluisdev) |
+| Leonardo Dupont Dias | |
 
 <br>
 
