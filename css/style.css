@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
 
+/* aqui muda a fonte, a cor de fundo e a cor do texto do site todo */
 body {
     font-family: 'Poppins', Arial, sans-serif;
     margin: 0;
@@ -7,6 +8,7 @@ body {
     color: black;
 }
 
+/* aqui muda a cor dos titulos */
 h1 {
     color: #0d47a1;
 }
@@ -47,6 +49,7 @@ img {
     color: gray;
 }
 
+/* aqui muda a cor de fundo do topo do site */
 header {
     background-color: #0d47a1;
     padding: 10px;
@@ -59,6 +62,7 @@ header {
     text-decoration: none;
 }
 
+/* aqui muda a cor do "Ja" do logo */
 .logo span {
     color: #ffd54f;
 }
@@ -77,11 +81,13 @@ nav a {
     color: white;
 }
 
+/* aqui muda a cor do link da pagina que esta aberta no menu */
 nav a.ativo {
     color: #ffd54f;
     font-weight: bold;
 }
 
+/* aqui muda a cor de fundo do banner da pagina inicial */
 .banner {
     background-color: #1976d2;
     color: white;
@@ -97,6 +103,7 @@ nav a.ativo {
     font-weight: bold;
 }
 
+/* aqui muda a cor de fundo do titulo das outras paginas */
 .banner-pagina {
     background-color: #1976d2;
     color: white;
@@ -108,6 +115,7 @@ nav a.ativo {
     color: white;
 }
 
+/* aqui muda a cor dos botoes laranja (ex: ver hospedagens) */
 .botao {
     display: inline-block;
     background-color: #ffa726;
@@ -123,6 +131,7 @@ nav a.ativo {
     background-color: darkorange;
 }
 
+/* aqui muda a cor do botao de reservar dos cards */
 .botao-secundario {
     background-color: #1976d2;
     color: white;
@@ -152,6 +161,7 @@ nav a.ativo {
     color: gray;
 }
 
+/* aqui muda a cor do preco */
 .preco {
     font-size: 18px;
     font-weight: bold;
@@ -163,6 +173,7 @@ nav a.ativo {
     color: gray;
 }
 
+/* aqui muda a cor da etiqueta do tipo (chale, casa...) */
 .etiqueta {
     background-color: #bbdefb;
     font-size: 12px;
@@ -191,6 +202,7 @@ nav a.ativo {
     cursor: pointer;
 }
 
+/* aqui muda a cor do filtro que esta selecionado */
 .btn-filtro.ativo {
     background-color: #1976d2;
     color: white;
@@ -230,6 +242,7 @@ nav a.ativo {
     opacity: 0.5;
 }
 
+/* aqui muda a borda da foto selecionada na galeria */
 .miniaturas img.selecionada {
     opacity: 1;
     border: 2px solid orange;
@@ -258,6 +271,7 @@ caption {
     padding: 5px;
 }
 
+/* aqui muda a cor do cabecalho da tabela */
 th {
     background-color: #1976d2;
     color: white;
@@ -296,6 +310,7 @@ textarea {
     font-size: 14px;
 }
 
+/* aqui muda como o campo fica quando esta errado (o javascript coloca essa classe) */
 .erro {
     border: 2px solid red !important;
     background-color: #ffdddd !important;
@@ -345,12 +360,14 @@ textarea {
     font-style: normal;
 }
 
+/* aqui muda a cor da faixa laranja (tem um imovel para alugar?) */
 .faixa {
     background-color: orange;
     text-align: center;
     padding: 20px;
 }
 
+/* aqui muda a cor do rodape */
 footer {
     background-color: #333333;
     color: white;
@@ -363,6 +380,7 @@ footer a {
     color: #ffd54f;
 }
 
+/* botao voltar ao topo: comeca escondido, o javascript mostra quando rola a pagina */
 #btnTopo {
     display: none;
     position: fixed;
@@ -372,6 +390,7 @@ footer a {
     cursor: pointer;
 }
 
+/* aqui arredonda os cantos dos cards e das caixas */
 .card,
 .caixa,
 .filtros,
@@ -384,12 +403,14 @@ footer a {
     border-radius: 5px;
 }
 
+/* aqui coloca a sombra nos cards */
 .card,
 .caixa {
     border: none;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
+/* aqui deixa todas as fotos dos cards com a mesma altura */
 .card img {
     height: 180px;
     object-fit: cover;
@@ -404,6 +425,7 @@ footer a {
     opacity: 0.85;
 }
 
+/* aqui tira o sublinhado do menu */
 nav a {
     text-decoration: none;
     padding: 5px 10px;
@@ -431,10 +453,12 @@ td {
     border: 1px solid #cccccc;
 }
 
+/* aqui deixa a tabela listrada (uma linha sim, outra nao) */
 tbody tr:nth-child(even) td {
     background-color: #f2f2f2;
 }
 
+/* no celular fica tudo em uma coluna so */
 @media (max-width: 768px) {
     .detalhes,
     .form-reserva {
